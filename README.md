@@ -30,6 +30,7 @@ Computer Engineering graduate from Tokat Gaziosmanpaşa University with hands-on
 
 ### 🚀 Featured DevOps Projects
 
+- **[k8s-fastapi-postgres](https://github.com/ekremeness/k8s-fastapi-postgres)** — Production-style **Kubernetes** stack (`FastAPI` + `PostgreSQL`) featuring isolated `Namespace`, `Secret` management, `PVC` persistent storage, `Readiness/Liveness Probes`, CPU/RAM limits, `LoadBalancer` vs `ClusterIP` isolation, and `HPA` autoscaling.
 - **[devops-starter-stack](https://github.com/ekremeness/devops-starter-stack)** — Production-style 3-tier containerized stack (`Nginx` Reverse Proxy + `FastAPI` + `PostgreSQL`) featuring multi-stage non-root Docker builds, isolated bridge networking, persistent volumes, healthchecks, and an automated **GitHub Actions CI + Trivy** vulnerability scanning pipeline.
 
 ---
