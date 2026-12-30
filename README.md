@@ -20,16 +20,18 @@ Computer Engineering graduate from Tokat Gaziosmanpaşa University with hands-on
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 
-**Security & Currently Learning**
+**Security & Observability**
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Trivy](https://img.shields.io/badge/Trivy_Security-1904DA?style=flat-square&logo=aquasecurity&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 
 ---
 
 ### 🚀 Featured DevOps Projects
 
+- **[observability-siem-stack](https://github.com/ekremeness/observability-siem-stack)** — End-to-end **Observability & Security Alerting** stack (`Prometheus` + `Grafana` + `FastAPI`) with provisioned Grafana datasources, live HTTP/latency metrics, and automated alerting rules for service downtime, `5xx` errors, and unauthorized `/admin` (`401`) brute-force attempts.
 - **[k8s-fastapi-postgres](https://github.com/ekremeness/k8s-fastapi-postgres)** — Production-style **Kubernetes** stack (`FastAPI` + `PostgreSQL`) featuring isolated `Namespace`, `Secret` management, `PVC` persistent storage, `Readiness/Liveness Probes`, CPU/RAM limits, `LoadBalancer` vs `ClusterIP` isolation, and `HPA` autoscaling.
 - **[devops-starter-stack](https://github.com/ekremeness/devops-starter-stack)** — Production-style 3-tier containerized stack (`Nginx` Reverse Proxy + `FastAPI` + `PostgreSQL`) featuring multi-stage non-root Docker builds, isolated bridge networking, persistent volumes, healthchecks, and an automated **GitHub Actions CI + Trivy** vulnerability scanning pipeline.
 
